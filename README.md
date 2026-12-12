@@ -1,0 +1,1 @@
+# sns-promotion-images
